@@ -36,3 +36,65 @@
     transform: rotate(360deg);
   }
 }
+/* src/App.css */
+
+/* Page background */
+body {
+  background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Center container */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+}
+
+/* Product card */
+.product-card {
+  width: 22rem;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Product image */
+.product-card img {
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+/* Text */
+.product-card h3 {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.product-card p {
+  color: #555;
+}
+
+/* Greeting section */
+.greeting {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.greeting h4 {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.greeting img {
+  border-radius: 50%;
+  margin-top: 10px;
+  border: 3px solid #2c3e50;
+}
